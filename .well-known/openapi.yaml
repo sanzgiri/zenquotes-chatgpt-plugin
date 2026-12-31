@@ -4,7 +4,7 @@ info:
   description: Gets a random quote from zenquotes.io
   version: 1.0.0
   servers:
-    - url: https://localhost:8080
+    - url: http://helpmethink.eastus2.cloudapp.azure.com:8000
 paths:
   /quote:
     get:
