@@ -9,10 +9,10 @@
   },
   "api": {
       "type": "openapi",
-      "url": "http://localhost:8000/.well-known/openapi.yaml",
+      "url": "https://www.llmojo.com/.well-known/openapi.yaml",
       "is_user_authenticated": "false"
   },
-  "logo_url": "http://localhost:8000/.well-known/logo.png",
+  "logo_url": "https://www.llmojo.com/.well-known/logo.png",
   "contact_email": "sanzgiri@gmail.com",
-  "legal_info_url": "http://localhost.com:8000/legal.txt"
+  "legal_info_url": "https://www.llmojo.com/.well-known/legal.txt"
 }
